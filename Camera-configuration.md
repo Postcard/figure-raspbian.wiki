@@ -17,9 +17,10 @@ Choice: 12 22
 Choice: 13 25                                                                                                                                          
 Choice: 14 29 
 ```
-**ISO Speed **                                                                                                                                      
-Type: RADIO                                                                                                                                            
-                                                                                                                                         
+### ISO Speed                                                                                                                                      
+                                                                                                                                           
+
+```                                                                                                                                         
 Choice: 0 Auto                                                                                                                                         
 Choice: 1 100                                                                                                                                          
 Choice: 2 200                                                                                                                                          
@@ -28,12 +29,12 @@ Choice: 4 800
 Choice: 5 1600                                                                                                                                         
 Choice: 6 3200                                                                                                                                         
 Choice: 7 6400 
+```
 
 
-
-**Shutter Speed  **                                                                                                                                 
-Type: RADIO                                                                                                                                            
-                                                                                                                                       
+### Shutter Speed                                                                                                                                  
+                                                                                                                                           
+```                                                                                                                                       
 Choice: 0 bulb                                                                                                                                         
 Choice: 1 30                                                                                                                                           
 Choice: 2 25                                                                                                                                           
@@ -87,3 +88,4 @@ Choice: 49 1/2000
 Choice: 50 1/2500                                                                                                                                      
 Choice: 51 1/3200                                                                                                                                      
 Choice: 52 1/4000 
+```
