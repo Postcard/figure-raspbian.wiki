@@ -1,6 +1,6 @@
-**Label: Aperture  **                                                                                                                                      
+**Label: Aperture **                                                                                                                                      
                                                                                                                                            
-                                                                                                                                           
+```                                                                                                                                           
 Choice: 0 5.6                                                                                                                                          
 Choice: 1 6.3                                                                                                                                          
 Choice: 2 7.1                                                                                                                                          
@@ -16,7 +16,7 @@ Choice: 11 20
 Choice: 12 22                                                                                                                                          
 Choice: 13 25                                                                                                                                          
 Choice: 14 29 
-
+```
 **ISO Speed **                                                                                                                                      
 Type: RADIO                                                                                                                                            
                                                                                                                                          
