@@ -1,5 +1,5 @@
-Label: Aperture                                                                                                                                        
-Type: RADIO                                                                                                                                            
+**Label: Aperture  **                                                                                                                                      
+                                                                                                                                           
                                                                                                                                            
 Choice: 0 5.6                                                                                                                                          
 Choice: 1 6.3                                                                                                                                          
@@ -17,7 +17,7 @@ Choice: 12 22
 Choice: 13 25                                                                                                                                          
 Choice: 14 29 
 
-Label: ISO Speed                                                                                                                                       
+**ISO Speed **                                                                                                                                      
 Type: RADIO                                                                                                                                            
                                                                                                                                          
 Choice: 0 Auto                                                                                                                                         
@@ -31,7 +31,7 @@ Choice: 7 6400
 
 
 
-Label: Shutter Speed                                                                                                                                   
+**Shutter Speed  **                                                                                                                                 
 Type: RADIO                                                                                                                                            
                                                                                                                                        
 Choice: 0 bulb                                                                                                                                         
