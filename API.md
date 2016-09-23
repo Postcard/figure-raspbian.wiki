@@ -2,7 +2,7 @@ La cabine photo expose une API web simple permettant de réaliser la plupart des
 
 Pour que ce soit plus simple d'utilisation et transparent, on proxy chaque device au niveau de l'API Figure. On aura donc accès aux endpoints suivants:
 ```
-POST api.figuredevices.com/photobooths/{resin_uuid}/trigger 
+**POST api.figuredevices.com/photobooths/{resin_uuid}/trigger **
 Déclenche une prise de vue et l'impression de la photo.
 ```
 
