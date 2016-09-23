@@ -1,6 +1,6 @@
 La cabine photo expose une API web simple permettant de réaliser la plupart des actions à distance (prendre une photo, imprimer, faire un test de template, etc). On se sert pour cela d'une fonctionnalité de Resin.io qui permet d'exposer le port 80 de chaque device connecté sur une url dédié. Un petit serveur léger tourne sur les Raspberry et un système de verrouillage sur les devices permet d'assurer qu'il n'y a pas de conflits entre l'utilisateur "physique" de la cabine et l'utilisateur à distance. 
 
-Pour que ce soit plus simple d'utilisation et transparent, on proxy chaque device au niveau de l'API Figure. On aura donc accès aux endpoints suivants:
+Pour que ce soit plus simple d'utilisation et transparent, on proxy chaque device au niveau de l'API Figure. Il faut être loggué en tant que `rent@figuredevices.com` ou `admin@figuredevices.com`.
 ```
 POST api.figuredevices.com/photobooths/{resin_uuid}/trigger
 Déclenche une prise de vue et l'impression de la photo.
