@@ -19,7 +19,7 @@ Choice: 14 29
 ```
  
 ### Aperture (EF-S 24 mm f /2.8 STM)
-
+```
 Choice: 0 2.8
 Choice: 1 3.2
 Choice: 2 3.5
@@ -39,7 +39,7 @@ Choice: 15 16
 Choice: 16 18
 Choice: 17 20
 Choice: 18 22
-
+```
 ### ISO Speed                                                                                                                                      
                                                                                                                                            
 
