@@ -1,5 +1,5 @@
-### Aperture                                                                                                                                      
-                                                                                                                                           
+### Aperture (EF-S 10-18 mm f/4,5-5,6 IS STM)
+                                                                                                                                                                                                                                                                       
 ```                                                                                                                                           
 Choice: 0 5.6                                                                                                                                          
 Choice: 1 6.3                                                                                                                                          
@@ -17,6 +17,29 @@ Choice: 12 22
 Choice: 13 25                                                                                                                                          
 Choice: 14 29 
 ```
+ 
+### Aperture (EF-S 24 mm f /2.8 STM)
+
+Choice: 0 2.8
+Choice: 1 3.2
+Choice: 2 3.5
+Choice: 3 4
+Choice: 4 4.5
+Choice: 5 5
+Choice: 6 5.6
+Choice: 7 6.3
+Choice: 8 7.1
+Choice: 9 8
+Choice: 10 9
+Choice: 11 10
+Choice: 12 11
+Choice: 13 13
+Choice: 14 14
+Choice: 15 16
+Choice: 16 18
+Choice: 17 20
+Choice: 18 22
+
 ### ISO Speed                                                                                                                                      
                                                                                                                                            
 
